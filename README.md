@@ -1,1 +1,2 @@
 "# boutique-stock" 
+"# eksboutique-stock" 
